@@ -14,3 +14,18 @@
 -- Display / Describe the structure of a table
 -- DESC games;
 -- DESCRIBE games;
+
+
+-- Creating a table
+CREATE TABLE games(
+    name VARCHAR(50) DEFAULT 'Anonymous',
+    release_year INT DEFAULT 2027,
+    ratings INT
+);
+
+-- Describing a table structure
+DESC games;
+
+-- Dropping / Deleting a table
+DROP TABLE games;
+
